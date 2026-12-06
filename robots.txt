@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /dashboard/
+Disallow: /prescriber-dashboard/
 
 Sitemap: https://withrx.app/sitemap.xml
