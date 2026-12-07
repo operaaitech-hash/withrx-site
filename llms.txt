@@ -18,9 +18,9 @@
 - [Terms & Conditions | WithRX](https://withrx.app/terms): Read the WithRX Terms & Conditions. Understand the rules and guidelines for using the WithRX patient-prescriber support platform.
 
 ## Guides
-- [How to store Mounjaro and Wegovy, and how long a pen can stay out of the fridge](https://withrx.app/guides/how-to-store-mounjaro-and-wegovy/): Fridge rules for Mounjaro KwikPen and Wegovy FlexTouch from their leaflets, how long each pen lasts out of the fridge, what to do if a pen was frozen or left in a hot car, and travel.
-- [Missed a Mounjaro dose? What the leaflet says to do](https://withrx.app/guides/missed-mounjaro-dose-what-to-do/): The Mounjaro leaflet rule for a missed dose, with the 4-day cut-off, the 3-day minimum gap between doses, how to move your injection day, and when to ask your pharmacist.
-- [The Mounjaro dose schedule from 2.5 mg to 15 mg, explained](https://withrx.app/guides/mounjaro-dose-schedule-explained/): How Mounjaro is stepped up, from the 2.5 mg starting dose through 5, 7.5, 10, 12.5 and 15 mg, why each step lasts at least four weeks, what a KwikPen contains, and what the NHS eligibility rules are.
+- [How to store Mounjaro and Wegovy, and how long a pen can stay out of the fridge](https://withrx.app/guides/how-to-store-mounjaro-and-wegovy/): Fridge rules for Mounjaro KwikPen and Wegovy FlexTouch from their leaflets, how long each pen lasts out of the fridge, and what to do after freezing, heat or travel.
+- [Missed a Mounjaro dose? What the leaflet says to do](https://withrx.app/guides/missed-mounjaro-dose-what-to-do/): The Mounjaro leaflet rule for a missed dose: the 4-day cut-off, the 3-day minimum gap, how to move your injection day, and when to ask your pharmacist.
+- [The Mounjaro dose schedule from 2.5 mg to 15 mg, explained](https://withrx.app/guides/mounjaro-dose-schedule-explained/): How Mounjaro is stepped up from 2.5 mg to 15 mg, why each step lasts at least four weeks, what a KwikPen holds, and the NHS eligibility rules from NICE.
 
 ## Comparisons
 - [WithRX vs a paper diary or the Notes app for tracking Mounjaro and Wegovy](https://withrx.app/compare/withrx-vs-a-paper-diary-or-notes-app/): A notebook or Notes app can track a GLP-1 medicine well. Here is what they do better than an app, what they do worse, and when WithRX is worth it.
@@ -28,7 +28,7 @@
 
 ## Features
 - [Link to your pharmacy: how a single code lets your pharmacist see the weeks between reviews](https://withrx.app/features/link-to-your-pharmacy/): How the WithRX pharmacy link works, what the pharmacy sees and does not see, what consent covers, and how to stop sharing in one tap.
-- [Private by design: no account, no adverts, no tracking, and a delete button that means it](https://withrx.app/features/private-by-design/): How WithRX handles your data. Everything stays on your phone unless you link to a pharmacy, there is no account or analytics, and you can export or delete it all from Settings.
+- [Private by design: no account, no adverts, no tracking, and a delete button that means it](https://withrx.app/features/private-by-design/): How WithRX handles your data: everything stays on your phone unless you link a pharmacy, no account or analytics, and export or delete it all from Settings.
 - [The daily check-in: a minute a day, so your review is about the real weeks in between](https://withrx.app/features/daily-check-in/): What the WithRX daily check-in records (appetite, energy, mood, food noise, hydration, side effects, weight) and why a minute a day changes a pharmacy review.
 
 ## About
