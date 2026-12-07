@@ -1,0 +1,35 @@
+# WithRX
+
+> WithRX is a free daily check-in app for people in the UK using prescribed GLP-1 weight-management medicines (Mounjaro, Wegovy, Saxenda, Ozempic), and a dashboard for the pharmacies that look after them. WithRX does not prescribe, sell or supply medicines and gives no medical advice.
+
+## Site pages
+- [WithRX | Support and Insight, Alongside Your Prescription](https://withrx.app/): WithRX helps patients and prescribers stay aligned between appointments through structured check-ins and clear summaries. Not a medical service.
+- [Free Clinical Pharmacy Tools for Pharmacists & Prescribers | WithRX](https://withrx.app/tools): Free interactive clinical tools for pharmacists, prescribers, and clinical reviewers. Medication review calculators, polypharmacy risk checks, adherence scoring, checklists, and templates. No login required.
+- [Medication Review Time Calculator: Free Tool for Pharmacists | WithRX](https://withrx.app/tools/medication-review-time-calculator): Estimate how long a structured medication review will take based on medication count, complexity, and review type. Free tool for pharmacists and prescribers.
+- [Patient Follow-up Checklist Generator: Free Tool for Pharmacists | WithRX](https://withrx.app/tools/patient-followup-checklist): Generate a structured patient follow-up checklist for medication reviews. Customised by review type, chronic conditions, and recent changes. Free for pharmacists.
+- [Polypharmacy Risk Check: Free Screening Tool for Pharmacists | WithRX](https://withrx.app/tools/polypharmacy-risk-check): Assess polypharmacy risk tier based on medication count, patient age, and high-risk drug classes. Free screening tool for pharmacists and prescribers.
+- [Medication Adherence Risk Score: Free Calculator for Pharmacists | WithRX](https://withrx.app/tools/adherence-risk-score): Calculate a medication adherence risk score based on dosing complexity, side effects, and patient factors. Free screening tool for pharmacists and prescribers.
+- [Medication Review Template Generator: Free Tool for Pharmacists | WithRX](https://withrx.app/tools/medication-review-template): Generate a structured medication review documentation template tailored to review type and patient complexity. Free tool for pharmacists and prescribers.
+- [Repeat Prescription Risk Check: Free Tool for Pharmacists | WithRX](https://withrx.app/tools/repeat-prescription-risk-check): Identify risk flags in repeat prescriptions based on duration, medication class, and monitoring gaps. Free safety screening tool for pharmacists.
+- [Deprescribing Prompt Generator: Free Tool for Prescribers | WithRX](https://withrx.app/tools/deprescribing-prompt-generator): Generate neutral, guideline-aligned clinical discussion prompts for deprescribing conversations. Free tool for pharmacists and prescribers.
+- [Prescriber Dashboard | WithRX](https://withrx.app/prescriber-dashboard): A clear overview of patient check-ins, summaries and review preparation in one place. Patient-reported information only. All clinical decisions remain with the prescriber.
+- [Start Assessment | WithRX](https://withrx.app/assessment): Tell us whether you are a patient or a prescriber and answer a few questions about weight management support. WithRX is not a medical service.
+- [Privacy Policy | WithRX](https://withrx.app/privacy): WithRX privacy policy. The WithRX app stores all data locally on your device. No analytics, no tracking SDKs, no third-party data sharing. UK GDPR compliant.
+- [Terms & Conditions | WithRX](https://withrx.app/terms): Read the WithRX Terms & Conditions. Understand the rules and guidelines for using the WithRX patient-prescriber support platform.
+
+## Guides
+- [How to store Mounjaro and Wegovy, and how long a pen can stay out of the fridge](https://withrx.app/guides/how-to-store-mounjaro-and-wegovy/): Fridge rules for Mounjaro KwikPen and Wegovy FlexTouch from their leaflets, how long each pen lasts out of the fridge, what to do if a pen was frozen or left in a hot car, and travel.
+- [Missed a Mounjaro dose? What the leaflet says to do](https://withrx.app/guides/missed-mounjaro-dose-what-to-do/): The Mounjaro leaflet rule for a missed dose, with the 4-day cut-off, the 3-day minimum gap between doses, how to move your injection day, and when to ask your pharmacist.
+- [The Mounjaro dose schedule from 2.5 mg to 15 mg, explained](https://withrx.app/guides/mounjaro-dose-schedule-explained/): How Mounjaro is stepped up, from the 2.5 mg starting dose through 5, 7.5, 10, 12.5 and 15 mg, why each step lasts at least four weeks, what a KwikPen contains, and what the NHS eligibility rules are.
+
+## Comparisons
+- [WithRX vs a paper diary or the Notes app for tracking Mounjaro and Wegovy](https://withrx.app/compare/withrx-vs-a-paper-diary-or-notes-app/): A notebook or Notes app can track a GLP-1 medicine well. Here is what they do better than an app, what they do worse, and when WithRX is worth it.
+- [WithRX vs Stackr: which GLP-1 tracker fits a UK patient on a prescription?](https://withrx.app/compare/withrx-vs-stackr/): An honest comparison of WithRX and Stackr for people on Mounjaro or Wegovy in the UK. Where Stackr is stronger, where WithRX is, and which to pick.
+
+## Features
+- [Link to your pharmacy: how a single code lets your pharmacist see the weeks between reviews](https://withrx.app/features/link-to-your-pharmacy/): How the WithRX pharmacy link works, what the pharmacy sees and does not see, what consent covers, and how to stop sharing in one tap.
+- [Private by design: no account, no adverts, no tracking, and a delete button that means it](https://withrx.app/features/private-by-design/): How WithRX handles your data. Everything stays on your phone unless you link to a pharmacy, there is no account or analytics, and you can export or delete it all from Settings.
+- [The daily check-in: a minute a day, so your review is about the real weeks in between](https://withrx.app/features/daily-check-in/): What the WithRX daily check-in records (appetite, energy, mood, food noise, hydration, side effects, weight) and why a minute a day changes a pharmacy review.
+
+## About
+- [Oliver Hammond](https://withrx.app/about/oliver-hammond/): Founder, WithRX. Who writes the guides and how they are checked.
