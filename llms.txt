@@ -18,6 +18,8 @@
 - [Terms & Conditions | WithRX](https://withrx.app/terms): Read the WithRX Terms & Conditions. Understand the rules and guidelines for using the WithRX patient-prescriber support platform.
 
 ## Guides
+- [A GLP-1 follow-up checklist for pharmacy reviews](https://withrx.app/guides/glp-1-follow-up-checklist-for-pharmacies/): A practical checklist for the four-weekly GLP-1 review in a pharmacy: what to ask, what to check against the leaflet, red flags, and what to record.
+- [How to run a GLP-1 weight-management service in a community pharmacy](https://withrx.app/guides/how-to-run-a-glp-1-service-in-a-community-pharmacy/): What the GPhC's 2025 guidance requires for weight-management medicines, the NICE criteria and stopping rules, a follow-up process, and where patient data fits.
 - [How to store Mounjaro and Wegovy, and how long a pen can stay out of the fridge](https://withrx.app/guides/how-to-store-mounjaro-and-wegovy/): Fridge rules for Mounjaro KwikPen and Wegovy FlexTouch from their leaflets, how long each pen lasts out of the fridge, and what to do after freezing, heat or travel.
 - [Missed a Mounjaro dose? What the leaflet says to do](https://withrx.app/guides/missed-mounjaro-dose-what-to-do/): The Mounjaro leaflet rule for a missed dose: the 4-day cut-off, the 3-day minimum gap, how to move your injection day, and when to ask your pharmacist.
 - [The Mounjaro dose schedule from 2.5 mg to 15 mg, explained](https://withrx.app/guides/mounjaro-dose-schedule-explained/): How Mounjaro is stepped up from 2.5 mg to 15 mg, why each step lasts at least four weeks, what a KwikPen holds, and the NHS eligibility rules from NICE.
