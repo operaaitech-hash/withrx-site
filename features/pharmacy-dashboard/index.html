@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The pharmacy dashboard: software for following up GLP-1 weight loss injection patients between reviews | WithRX</title>
+<meta name="description" content="What the WithRX pharmacy dashboard shows: patients, check-ins, injection logs, alerts, review records, messages, exports and team roles, and what it does not do." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://withrx.app/features/pharmacy-dashboard/" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="WithRX" />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:title" content="The pharmacy dashboard: software for following up GLP-1 weight loss injection patients between reviews | WithRX" />
+<meta property="og:description" content="What the WithRX pharmacy dashboard shows: patients, check-ins, injection logs, alerts, review records, messages, exports and team roles, and what it does not do." />
+<meta property="og:url" content="https://withrx.app/features/pharmacy-dashboard/" />
+<meta property="og:image" content="https://withrx.app/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="The pharmacy dashboard: software for following up GLP-1 weight loss injection patients between reviews | WithRX" />
+<meta name="twitter:description" content="What the WithRX pharmacy dashboard shows: patients, check-ins, injection logs, alerts, review records, messages, exports and team roles, and what it does not do." />
+<meta name="twitter:image" content="https://withrx.app/og-image.jpg" />
+<meta name="theme-color" content="#fbf7f5" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+<style>@font-face{font-family:"Outfit";font-style:normal;font-weight:100 900;font-display:swap;src:url("/fonts/outfit-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+*{box-sizing:border-box}html{background:#fbf7f5;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Outfit,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:hsl(20 28% 20%);background:#fff;line-height:1.65;font-size:17px}
+a{color:#5c4035}
+.wrap{max-width:80rem;margin:0 auto;padding:0 1rem}@media(min-width:640px){.wrap{padding:0 1.5rem}}@media(min-width:1024px){.wrap{padding:0 2rem}}
+.hdr{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(4px);border-bottom:1px solid rgba(0,0,0,.06)}
+.hdr .row{display:flex;align-items:center;justify-content:space-between;gap:.5rem;height:3.5rem}@media(min-width:1024px){.hdr .row{height:5rem}}
+.hdr img{height:2.5rem;width:auto}@media(min-width:1024px){.hdr img{height:3.5rem}}
+.nav{display:none;gap:1.5rem;align-items:center}@media(min-width:1024px){.nav{display:flex}}
+.nav a{font-size:13px;font-weight:500;color:hsl(20 20% 45%);text-decoration:none;padding:.5rem .75rem;border-radius:6px}.nav a:hover,.nav a[aria-current]{color:hsl(20 28% 20%)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(90deg,#5c4035,#7a5a4a);color:#fff;font-weight:500;text-decoration:none;border-radius:8px;padding:.625rem 1.25rem;font-size:15px;white-space:nowrap}
+.btn.sm{font-size:12px;padding:.5rem .625rem;border-radius:6px}@media(min-width:1024px){.btn.sm{display:none}}
+.btn.big{display:none}@media(min-width:1024px){.btn.big{display:inline-flex}}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1rem 4rem}@media(min-width:1024px){main{padding:4rem 2rem 5rem}}
+.crumbs{font-size:13px;color:hsl(20 20% 45%);margin-bottom:1.5rem}.crumbs a{color:inherit;text-decoration:none}.crumbs a:hover{text-decoration:underline}.crumbs span{margin:0 .4rem}
+h1{font-size:2rem;line-height:1.15;font-weight:300;color:#5c4035;margin:0 0 1rem}@media(min-width:640px){h1{font-size:2.5rem}}
+.meta{font-size:13px;color:hsl(20 20% 45%);margin-bottom:1.75rem}.meta a{color:inherit}
+.note{background:#fbf7f5;border-left:3px solid #5c4035;padding:.75rem 1rem;font-size:14px;color:hsl(20 20% 38%);margin:0 0 1.75rem;border-radius:0 6px 6px 0}
+.answer{font-size:1.15rem;line-height:1.55;color:hsl(20 28% 20%);margin:0 0 2rem}
+article h2{font-size:1.45rem;font-weight:400;color:#5c4035;margin:2.25rem 0 .75rem;line-height:1.25}
+article h3{font-size:1.1rem;font-weight:500;margin:1.75rem 0 .5rem}
+article p{margin:0 0 1rem}article ul,article ol{padding-left:1.4rem;margin:0 0 1rem}article li{margin:.3rem 0}
+article blockquote{margin:1rem 0;padding:.25rem 1rem;border-left:3px solid #e6dcd6;color:hsl(20 20% 38%)}
+.table-wrap{overflow-x:auto;margin:1rem 0 1.5rem}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:.55rem .7rem;border-bottom:1px solid #eee5df;vertical-align:top}th{font-weight:500;color:#5c4035;background:#fbf7f5}
+.cta{background:#fbf7f5;border-radius:8px;padding:1.5rem;margin:2.5rem 0}@media(min-width:640px){.cta{padding:2rem}}
+.cta h2{margin:0 0 .5rem;font-size:1.2rem;font-weight:600}.cta p{margin:0 0 1rem;font-size:15px;color:hsl(20 20% 38%)}
+.related{margin:2.5rem 0}.related h2{font-size:1.2rem;font-weight:500;margin:0 0 .75rem}.related ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.related li a{display:block;background:#fff;border:1px solid #eee5df;border-radius:8px;padding:.85rem 1rem;text-decoration:none;color:inherit}.related li a:hover{border-color:#c9b5aa}.related li a strong{display:block;font-weight:500;color:#5c4035}.related li a span{font-size:13px;color:hsl(20 20% 45%)}
+.faq h3{font-size:1rem;font-weight:500;margin:1.25rem 0 .35rem}.faq p{font-size:15px;color:hsl(20 20% 38%)}
+.sources{font-size:14px;color:hsl(20 20% 38%);border-top:1px solid #eee5df;padding-top:1.25rem;margin-top:2.5rem}.sources h2{font-size:1rem;font-weight:500;margin:0 0 .5rem;color:#5c4035}.sources ol{padding-left:1.25rem;margin:0}.sources li{margin:.25rem 0;overflow-wrap:anywhere}
+.author{display:flex;gap:1rem;align-items:flex-start;border:1px solid #eee5df;border-radius:8px;padding:1rem 1.25rem;margin:2rem 0 0;font-size:14px;color:hsl(20 20% 38%)}.author strong{display:block;color:#5c4035;font-weight:500;font-size:15px}
+.ftr{background:#5c4035;color:#fff;margin-top:3rem}.ftr .wrap{padding-top:3rem;padding-bottom:3rem}
+.ftr .grid{display:grid;gap:2rem;grid-template-columns:1fr}@media(min-width:768px){.ftr .grid{grid-template-columns:1fr 1fr}}@media(min-width:1024px){.ftr .grid{grid-template-columns:repeat(4,1fr)}}
+.ftr h2{font-size:1.1rem;font-weight:600;margin:0 0 1rem}.ftr p,.ftr a,.ftr li{color:rgba(255,255,255,.7);font-size:14px;text-decoration:none}.ftr a:hover{color:#fff}.ftr ul{list-style:none;padding:0;margin:0}.ftr li{margin:.5rem 0}
+.ftr .brand{display:flex;align-items:center;gap:.5rem;margin-bottom:1.25rem;font-size:1.25rem;color:#fff}.ftr .brand img{width:40px;height:40px;border-radius:8px}
+.ftr .legal{border-top:1px solid rgba(255,255,255,.1);margin-top:2.5rem;padding-top:1.5rem;font-size:12px;color:rgba(255,255,255,.75);line-height:1.6}.ftr .legal strong{color:rgba(255,255,255,.9)}
+.ftr .legal .row{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;justify-content:space-between;margin-top:1rem}
+.index h1{margin-bottom:.5rem}.index .lede{color:hsl(20 20% 45%);margin:0 0 2rem}.index h2{font-size:1.35rem;font-weight:400;color:#5c4035;margin:2.25rem 0 .75rem}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}.cards li a{display:block;background:#fff;border:1px solid #eee5df;border-radius:8px;padding:1rem 1.15rem;text-decoration:none;color:inherit}.cards li a:hover{border-color:#c9b5aa}.cards strong{display:block;font-weight:500;color:#5c4035;margin-bottom:.2rem}.cards span{font-size:14px;color:hsl(20 20% 45%)}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:100}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The pharmacy dashboard: software for following up GLP-1 weight loss injection patients between reviews","description":"What the WithRX pharmacy dashboard shows: patients, check-ins, injection logs, alerts, review records, messages, exports and team roles, and what it does not do.","mainEntityOfPage":"https://withrx.app/features/pharmacy-dashboard/","datePublished":"2026-12-09","dateModified":"2026-12-09","inLanguage":"en-GB","author":{"@type":"Person","name":"Oliver Hammond","url":"https://withrx.app/about/oliver-hammond/","sameAs":["https://www.linkedin.com/in/oliverhammondopera"]},"publisher":{"@type":"Organization","@id":"https://withrx.app/#organization","name":"WithRX","url":"https://withrx.app/","logo":{"@type":"ImageObject","url":"https://withrx.app/assets/withrx-logo.png"}},"image":"https://withrx.app/og-image.jpg"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"WithRX","item":"https://withrx.app/"},{"@type":"ListItem","position":2,"name":"Features","item":"https://withrx.app/features/"},{"@type":"ListItem","position":3,"name":"The pharmacy dashboard: software for following up GLP-1 weight loss injection patients between reviews","item":"https://withrx.app/features/pharmacy-dashboard/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does the dashboard give clinical recommendations?","acceptedAnswer":{"@type":"Answer","text":"No. It shows what the patient recorded and raises plain alerts from that data, such as a long gap with no check-in. Every decision stays with the pharmacist or prescriber."}},{"@type":"Question","name":"How does a patient get linked?","acceptedAnswer":{"@type":"Answer","text":"You create a single-use invite code in the dashboard and give it to the patient. They enter it in the WithRX app, choose a display name and tick consent. You can revoke an unused code at any time."}},{"@type":"Question","name":"Can more than one person at the pharmacy use it?","acceptedAnswer":{"@type":"Answer","text":"Yes. Team members have roles (owner, pharmacist, staff). Owners and pharmacists can see an activity log of sign-ins, patient views, review records, messages, exports and team changes."}},{"@type":"Question","name":"What does it cost?","acceptedAnswer":{"@type":"Answer","text":"Pricing is not published on this page. Sign up and we will talk you through it, or email hello@withrx.app."}}]}</script>
+</head>
+<body>
+<header class="hdr"><a class="skip" href="#main">Skip to content</a><div class="wrap"><div class="row">
+<a href="/" aria-label="WithRX home"><img src="/assets/withrx-wordmark-240.webp" srcset="/assets/withrx-wordmark-240.webp 240w, /assets/withrx-wordmark-480.webp 480w" sizes="(min-width: 1024px) 168px, 120px" width="240" height="80" alt="WithRX" /></a>
+<div style="display:flex;align-items:center;gap:1rem">
+<nav class="nav" aria-label="Main"><a href="/">Home</a><a href="/guides/">Guides</a><a href="/compare/">Compare</a><a href="/features/" aria-current="page">Features</a><a href="/tools">Tools</a></nav>
+<a class="btn big" href="/prescriber-dashboard">Prescriber Dashboard &rarr;</a>
+<a class="btn sm" href="/prescriber-dashboard">Prescriber Dashboard &rarr;</a>
+</div></div></div></header>
+<main id="main">
+
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">WithRX</a><span>/</span><a href="/features/">Features</a><span>/</span>The pharmacy dashboard: software for following up GLP-1 weight loss injection patients between reviews</nav>
+<article>
+<h1>The pharmacy dashboard: software for following up GLP-1 weight loss injection patients between reviews</h1>
+<p class="meta">By <a href="/about/oliver-hammond/">Oliver Hammond</a> &middot; Published 2026-12-09 &middot; 3 min read</p>
+
+<p><strong>The WithRX pharmacy dashboard is web software for following up patients on prescribed GLP-1 weight loss injections between reviews. Each patient keeps a short daily check-in and injection log in the free WithRX app and links to your pharmacy with a single-use code. You then see their weeks on one screen, with plain alerts for gaps and strong side effects, and keep your review notes alongside.</strong></p>
+<p>A GLP-1 review in a community pharmacy is often a short appointment that has to cover a month or more. The dashboard exists so that the pharmacist opens the patient's page and already knows how those weeks went, instead of relying on what the patient remembers on the day.</p>
+<h3 id="what-you-see">What you see</h3>
+<p><strong>Patients list.</strong> Every linked patient with their display name, the date they linked, their last check-in, number of check-ins and a strip of recent days. Search by name and filter by all, needs attention, active or low engagement. The filter definitions are shown on screen: active means a check-in on most recent days, needs attention means an open alert, a recent strong side effect or a long quiet spell.</p>
+<p><strong>Patient page.</strong> The full run of daily check-ins (appetite, energy, mood, food noise, hydration, activity, side effects with how strong they felt, weight if recorded), the injection log with dates and sites, and notes if the patient chose to share them. Photos never leave the patient's phone.</p>
+<p><strong>Alerts.</strong> Generated by the server from the data, never diagnostic. Examples: no check-in for a stretch, a run of strong side effects, an unusual gap between injections. Alerts arrive in a daily 08:00 digest email, and a few kinds email at once. Each alert is a prompt for a person to look, not a conclusion.</p>
+<p><strong>Review records.</strong> Your own note for each review, kept against the patient, so the next review starts from the last one. A print summary is available for the patient's file.</p>
+<p><strong>Messages.</strong> Short messages from the pharmacy to the patient, shown inside their app. One direction, not a chat, and not for anything urgent.</p>
+<p><strong>Exports.</strong> CSV per patient and for the whole cohort, for audit, for a letter to the GP or for your own records.</p>
+<p><strong>Cohort figures.</strong> How many patients are linked, how many were active in the last seven days, how many alerts are open, and which reviews are due.</p>
+<p><strong>Team and activity.</strong> Owner, pharmacist and staff roles. Owners and pharmacists can see an activity log of who viewed, changed or downloaded what, and when. It cannot be edited, which is what makes it useful for governance.</p>
+<h3 id="what-it-will-show-when-app-version-1-2-is-released">What it will show when app version 1.2 is released</h3>
+<p>The next app version adds medicines with schedules, one-tap dose logs, supplies with doses remaining and expiry, and an adherence summary. The dashboard side is already built: a dose calendar per patient, 7-day and 28-day adherence, a refills-due list, and low-supply and missed-dose alerts. None of that is visible until patients are on the new app version, so it is described here as coming, not as available.</p>
+<h3 id="what-it-does-not-do">What it does not do</h3>
+<ul><li>It does not prescribe, recommend a dose or suggest a clinical action.</li><li>It is not monitored between reviews, and patients are told so. Shared check-ins are for the review, not a live watch.</li><li>It does not receive photos, or anything beyond what the patient chose to share. If the patient stops sharing, what they shared is removed from your view.</li><li>It does not replace your clinical record. It is the patient's own record, shown to you with their consent.</li></ul>
+<h3 id="where-it-fits-in-a-service">Where it fits in a service</h3>
+<p>If you are setting up or tightening a weight-management service, the dashboard covers the part between appointments. The rest, from consultation to supply, is set out in <a href="/guides/how-to-run-a-glp-1-service-in-a-community-pharmacy/">how to run a GLP-1 service in a community pharmacy</a>, and the questions to cover at each review are in <a href="/guides/glp-1-follow-up-checklist-for-pharmacies/">the GLP-1 follow-up checklist</a>. What the patient sees on their side is explained in <a href="/features/link-to-your-pharmacy/">linking the app to your pharmacy</a>.</p>
+<h3 id="getting-started">Getting started</h3>
+<p>Sign up with the pharmacy name, a contact name and email, and optionally your GPhC number. Create an invite code, hand it to a patient, and their check-ins appear as they make them. There is a demo pharmacy with sample patients, so you can see a populated dashboard before inviting anyone.</p>
+<section class="cta"><h2>See it with your own patients</h2><p>The WithRX pharmacy dashboard is free to set up. Invite a patient with a code and see their check-ins before the next review.</p><a class="btn" href="/dashboard/signup">Set up the pharmacy dashboard &rarr;</a></section>
+<section class="related"><h2>Related reading</h2><ul><li><a href="/features/link-to-your-pharmacy/"><strong>Link to your pharmacy: how a single code lets your pharmacist see the weeks between reviews</strong><span>How the WithRX pharmacy link works, what the pharmacy sees and does not see, what consent covers, and how to stop sharing in one tap.</span></a></li><li><a href="/features/daily-check-in/"><strong>The daily check-in: a minute a day, so your review is about the real weeks in between</strong><span>What the WithRX daily check-in records (appetite, energy, mood, food noise, hydration, side effects, weight) and why a minute a day changes a pharmacy review.</span></a></li><li><a href="/guides/how-to-run-a-glp-1-service-in-a-community-pharmacy/"><strong>How to run a GLP-1 weight-management service in a community pharmacy</strong><span>What the GPhC's 2025 guidance requires for weight-management medicines, the NICE criteria and stopping rules, a follow-up process, and where patient data fits.</span></a></li><li><a href="/guides/glp-1-follow-up-checklist-for-pharmacies/"><strong>A GLP-1 follow-up checklist for pharmacy reviews</strong><span>A practical checklist for the four-weekly GLP-1 review in a pharmacy: what to ask, what to check against the leaflet, red flags, and what to record.</span></a></li></ul></section>
+<section class="faq"><h2>Questions people ask</h2><h3>Does the dashboard give clinical recommendations?</h3><p>No. It shows what the patient recorded and raises plain alerts from that data, such as a long gap with no check-in. Every decision stays with the pharmacist or prescriber.</p><h3>How does a patient get linked?</h3><p>You create a single-use invite code in the dashboard and give it to the patient. They enter it in the WithRX app, choose a display name and tick consent. You can revoke an unused code at any time.</p><h3>Can more than one person at the pharmacy use it?</h3><p>Yes. Team members have roles (owner, pharmacist, staff). Owners and pharmacists can see an activity log of sign-ins, patient views, review records, messages, exports and team changes.</p><h3>What does it cost?</h3><p>Pricing is not published on this page. Sign up and we will talk you through it, or email hello@withrx.app.</p></section>
+
+<aside class="author"><div><strong>Oliver Hammond</strong>Founder, WithRX. Oliver Hammond founded WithRX in 2026 to give people on prescribed GLP-1 medicines a simple daily record, and to give the pharmacies looking after them a clear view between reviews. He is not a clinician. Every clinical statement on this site is taken from the medicine's own leaflet, the NHS, the MHRA or NICE, and linked so you can check it. <a href="/about/oliver-hammond/">More about the author</a>.</div></aside>
+</article>
+</main>
+<footer class="ftr"><div class="wrap"><div class="grid">
+<div><div class="brand"><img src="/assets/withrx-icon-96.webp" srcset="/assets/withrx-icon-96.webp 1x, /assets/withrx-icon-192.webp 2x" width="40" height="40" alt="" loading="lazy" /><span>WithRX</span></div><p>Support and insight, alongside prescribing.<br />Helping patients and prescribers stay aligned between appointments.</p></div>
+<div><h2>Quick Links</h2><ul><li><a href="/#how">How It Works</a></li><li><a href="/guides/">Guides</a></li><li><a href="/compare/">Comparisons</a></li><li><a href="/features/">Features</a></li><li><a href="/tools">Clinical Tools</a></li><li><a href="/#faqs">FAQs</a></li></ul></div>
+<div><h2>Connect</h2><ul><li><a href="https://www.linkedin.com/company/withrx" rel="noopener" target="_blank">LinkedIn</a></li><li><a href="https://x.com/withrxapp" rel="noopener" target="_blank">X</a></li><li><a href="https://www.instagram.com/withrxapp/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://www.tiktok.com/@withrxapp" rel="noopener" target="_blank">TikTok</a></li></ul></div>
+<div><h2>Contact</h2><p><a href="tel:03300437456">0330 043 7456</a><br /><a href="mailto:hello@withrx.app">hello@withrx.app</a></p><p>4 Park Road,<br />Hampton Wick,<br />Kingston Upon Thames,<br />England, KT1 4AS</p></div>
+</div>
+<div class="legal"><p><strong>Important:</strong> WithRX does <strong>not</strong> sell, supply, dispense, or prescribe GLP-1 medications (such as Wegovy, Ozempic, Mounjaro, Saxenda or Zepbound) or any other medicines. WithRX is a support and engagement tool for patients who already have a prescription from a qualified UK healthcare professional. We do not provide medical advice, diagnosis, or treatment, and all clinical decisions remain solely with your prescriber. WithRX is not affiliated with any pharmacy, weight-loss clinic, or online seller. If a website, social media account, or message uses the WithRX name to offer GLP-1 medication for sale, it is not us. Please report it to <a href="mailto:hello@withrx.app" style="text-decoration:underline">hello@withrx.app</a>.</p>
+<div class="row"><span>2026 WithRX Limited. All rights reserved.</span><span>WithRX Limited is registered in England and Wales. Company No. 17039417.</span><span><a href="/privacy">Privacy Policy</a> &nbsp; <a href="/terms">Terms &amp; Conditions</a></span></div></div>
+</div></footer>
+</body>
+</html>
