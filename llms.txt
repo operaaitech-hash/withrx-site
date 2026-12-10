@@ -18,6 +18,8 @@
 - [Terms & Conditions | WithRX](https://withrx.app/terms): Read the WithRX Terms & Conditions. Understand the rules and guidelines for using the WithRX patient-prescriber support platform.
 
 ## Guides
+- [How to stay on track with weight loss injections: what the data says about who stops, and what helps](https://withrx.app/guides/how-to-stay-on-track-with-glp-1-medicine/): About half of people stop GLP-1 weight loss injections within a year. Habits for the weekly injection, the side-effect weeks and the review, from the leaflets, NHS and NICE.
+- [The Wegovy dose schedule from 0.25 mg to 2.4 mg, and the new 7.2 mg dose, explained](https://withrx.app/guides/wegovy-dose-schedule-explained/): How Wegovy is stepped up every four weeks from 0.25 mg to 2.4 mg, when the 7.2 mg dose can follow, what a pen holds, the missed-dose rule and the NICE criteria.
 - [How much does Mounjaro cost in the UK? NHS charge, list price and what pharmacies charge in December 2026](https://withrx.app/guides/how-much-does-mounjaro-cost-uk/): Mounjaro costs £9.90 per item on an NHS prescription in England. Privately, a pen typically cost £164 to £300 in December 2026, by dose. List prices too.
 - [A GLP-1 follow-up checklist for pharmacy reviews](https://withrx.app/guides/glp-1-follow-up-checklist-for-pharmacies/): A practical checklist for the four-weekly GLP-1 review in a pharmacy: what to ask, what to check against the leaflet, red flags, and what to record.
 - [How to run a GLP-1 weight-management service in a community pharmacy](https://withrx.app/guides/how-to-run-a-glp-1-service-in-a-community-pharmacy/): What the GPhC's 2025 guidance requires for weight-management medicines, the NICE criteria and stopping rules, a follow-up process, and where patient data fits.
@@ -31,6 +33,7 @@
 - [WithRX vs Stackr: which GLP-1 tracker fits a UK patient on a prescription?](https://withrx.app/compare/withrx-vs-stackr/): An honest comparison of WithRX and Stackr for people on Mounjaro or Wegovy in the UK. Where Stackr is stronger, where WithRX is, and which to pick.
 
 ## Features
+- [Injection log and summaries: a dated record of every Mounjaro or Wegovy injection](https://withrx.app/features/injection-log-and-summaries/): How WithRX logs each injection day and site, and turns daily check-ins into 7-day and 30-day summaries, a weekly reflection, a monthly snapshot and a personal baseline.
 - [The pharmacy dashboard: software for following up GLP-1 weight loss injection patients between reviews](https://withrx.app/features/pharmacy-dashboard/): What the WithRX pharmacy dashboard shows: patients, check-ins, injection logs, alerts, review records, messages, exports and team roles, and what it does not do.
 - [Link to your pharmacy: how a single code lets your pharmacist see the weeks between reviews](https://withrx.app/features/link-to-your-pharmacy/): How the WithRX pharmacy link works, what the pharmacy sees and does not see, what consent covers, and how to stop sharing in one tap.
 - [Private by design: no account, no adverts, no tracking, and a delete button that means it](https://withrx.app/features/private-by-design/): How WithRX handles your data: everything stays on your phone unless you link a pharmacy, no account or analytics, and export or delete it all from Settings.
