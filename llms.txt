@@ -49,4 +49,4 @@
 - [The daily check-in: a minute a day, so your review is about the real weeks in between](https://withrx.app/features/daily-check-in/): What the WithRX daily check-in records (appetite, energy, mood, food noise, hydration, side effects, weight) and why a minute a day changes a pharmacy review.
 
 ## About
-- [Oliver Hammond](https://withrx.app/about/oliver-hammond/): Founder, WithRX. Who writes the guides and how they are checked.
+- [Oliver](https://withrx.app/about/oliver/): Founder, WithRX. Who writes the guides and how they are checked.
