@@ -18,6 +18,7 @@
 - [Terms & Conditions | WithRX](https://withrx.app/terms): Read the WithRX Terms & Conditions. Understand the rules and guidelines for using the WithRX patient-prescriber support platform.
 
 ## Guides
+- [Ozempic vs Wegovy vs Mounjaro: what is the difference in the UK?](https://withrx.app/guides/ozempic-vs-wegovy-vs-mounjaro/): Ozempic and Wegovy are both semaglutide; Mounjaro is tirzepatide. Only Wegovy and Mounjaro are licensed for weight loss in the UK. Licences, doses, trials, NHS.
 - [GLP-1 discontinuation rates: how many patients stop, when they stop, and what a pharmacy can do](https://withrx.app/guides/glp-1-patient-drop-off-what-the-data-says-and-what-to-do/): About half of patients stop a GLP-1 medicine within a year: 53.6% in a US study, 52% in Denmark, 18% by month three. The figures and a pharmacy's levers.
 - [How to get patients to use a tracking app, and keep using it: a guide for pharmacy GLP-1 services](https://withrx.app/guides/how-pharmacies-get-patients-to-log-doses/): Patient-reported data only works if patients report. What the evidence says, how to introduce an app in the consultation, and what stops the habit.
 - [Record keeping for a private weight loss injection service: what to record, and what the GPhC found missing](https://withrx.app/guides/private-glp-1-prescribing-record-keeping/): What to record for each patient on a private weight loss injection service, from BMI verification to batch and GP letters, and what GPhC inspections found.
