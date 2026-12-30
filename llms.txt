@@ -14,6 +14,7 @@
 - [Deprescribing Prompt Generator: Free Tool for Prescribers | WithRX](https://withrx.app/tools/deprescribing-prompt-generator): Generate neutral, guideline-aligned clinical discussion prompts for deprescribing conversations. Free tool for pharmacists and prescribers.
 - [Prescriber Dashboard | WithRX](https://withrx.app/prescriber-dashboard): A clear overview of patient check-ins, summaries and review preparation in one place. Patient-reported information only. All clinical decisions remain with the prescriber.
 - [Start Assessment | WithRX](https://withrx.app/assessment): Tell us whether you are a patient or a prescriber and answer a few questions about weight management support. WithRX is not a medical service.
+- [Pricing: WithRX Pharmacy Dashboard | From £49 a month](https://withrx.app/pricing): WithRX pharmacy dashboard pricing: free app for patients, 30 days free for pharmacies, then from £49 a month per branch plus VAT. Plans by active patients, cancel any time.
 - [Privacy Policy | WithRX](https://withrx.app/privacy): WithRX privacy policy. The WithRX app stores all data locally on your device. No analytics, no tracking SDKs, no third-party data sharing. UK GDPR compliant.
 - [Terms & Conditions | WithRX](https://withrx.app/terms): Read the WithRX Terms & Conditions. Understand the rules and guidelines for using the WithRX patient-prescriber support platform.
 
