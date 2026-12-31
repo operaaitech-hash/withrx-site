@@ -17,6 +17,7 @@
 - [Pricing: WithRX Pharmacy Dashboard | From £49 a month](https://withrx.app/pricing): WithRX pharmacy dashboard pricing: free app for patients, 30 days free for pharmacies, then from £49 a month per branch plus VAT. Plans by active patients, cancel any time.
 - [Privacy Policy | WithRX](https://withrx.app/privacy): WithRX privacy policy. The WithRX app stores all data locally on your device. No analytics, no tracking SDKs, no third-party data sharing. UK GDPR compliant.
 - [Terms & Conditions | WithRX](https://withrx.app/terms): Read the WithRX Terms & Conditions. Understand the rules and guidelines for using the WithRX patient-prescriber support platform.
+- [Where to inject Mounjaro or Wegovy: injection sites in 3D](https://withrx.app/injection-guide/): Turn a 3D figure to see where the UK leaflets say each injection can go, then follow the KwikPen steps one at a time.
 
 ## Guides
 - [Wegovy instructions: how to use the pen (UK steps)](https://withrx.app/guides/how-to-use-wegovy-pen/): New pen: check the flow once. Dial until the counter stops at your dose, inject, press for a slow count of 6. Plus the 7.2 mg dose, from the UK leaflet.
