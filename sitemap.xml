@@ -85,6 +85,12 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://withrx.app/guides/wegovy-prescribing-guidelines-uk/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://withrx.app/guides/how-to-use-wegovy-pen/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -92,19 +98,19 @@
   </url>
   <url>
     <loc>https://withrx.app/guides/wegovy-pill-uk-how-to-take-it/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://withrx.app/guides/can-i-get-mounjaro-on-the-nhs/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://withrx.app/guides/ozempic-vs-wegovy-vs-mounjaro/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -122,13 +128,13 @@
   </url>
   <url>
     <loc>https://withrx.app/guides/private-glp-1-prescribing-record-keeping/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://withrx.app/guides/running-low-on-mounjaro-what-to-do/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -140,7 +146,7 @@
   </url>
   <url>
     <loc>https://withrx.app/guides/switching-from-wegovy-to-mounjaro/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -170,7 +176,7 @@
   </url>
   <url>
     <loc>https://withrx.app/guides/mounjaro-side-effects-what-to-expect/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -188,7 +194,7 @@
   </url>
   <url>
     <loc>https://withrx.app/compare/withrx-for-pharmacies-vs-a-spreadsheet/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -200,7 +206,7 @@
   </url>
   <url>
     <loc>https://withrx.app/guides/how-to-stay-on-track-with-glp-1-medicine/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -212,7 +218,7 @@
   </url>
   <url>
     <loc>https://withrx.app/guides/wegovy-dose-schedule-explained/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -224,13 +230,13 @@
   </url>
   <url>
     <loc>https://withrx.app/guides/how-much-does-mounjaro-cost-uk/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://withrx.app/features/pharmacy-dashboard/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -248,7 +254,7 @@
   </url>
   <url>
     <loc>https://withrx.app/guides/mounjaro-dose-schedule-explained/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -260,7 +266,7 @@
   </url>
   <url>
     <loc>https://withrx.app/guides/how-to-run-a-glp-1-service-in-a-community-pharmacy/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -296,19 +302,19 @@
   </url>
   <url>
     <loc>https://withrx.app/guides/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://withrx.app/compare/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://withrx.app/features/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

@@ -6,11 +6,56 @@ Disallow: /go/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /dashboard/
+Disallow: /prescriber-dashboard/
+Disallow: /go/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /dashboard/
+Disallow: /prescriber-dashboard/
+Disallow: /go/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /dashboard/
+Disallow: /prescriber-dashboard/
+Disallow: /go/
+
 User-agent: ClaudeBot
 Allow: /
+Disallow: /dashboard/
+Disallow: /prescriber-dashboard/
+Disallow: /go/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /dashboard/
+Disallow: /prescriber-dashboard/
+Disallow: /go/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /dashboard/
+Disallow: /prescriber-dashboard/
+Disallow: /go/
+
 User-agent: PerplexityBot
 Allow: /
+Disallow: /dashboard/
+Disallow: /prescriber-dashboard/
+Disallow: /go/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /dashboard/
+Disallow: /prescriber-dashboard/
+Disallow: /go/
+
 User-agent: Google-Extended
 Allow: /
+Disallow: /dashboard/
+Disallow: /prescriber-dashboard/
+Disallow: /go/
 
 Sitemap: https://withrx.app/sitemap.xml
